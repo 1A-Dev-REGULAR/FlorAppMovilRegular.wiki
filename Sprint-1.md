@@ -9,14 +9,14 @@
 # Objetivo
 -Organizar y distribuir las tareas correspondientes al Sprint 1 del proyecto FlorAppMovil, priorizando la documentación, las historias de usuario, los criterios de aceptación, el plan de pruebas y la organización del Kanban.
 
-#Temas tratados 
+# Temas tratados 
 -Durante la reunión se revisó el estado de los entregables y las actividades necesarias para la presentación del proyecto.
 
 -Se estableció como fecha límite el 15 de septiembre para avanzar con las tareas de documentación, pruebas y creación de páginas.
 
 -También se trabajó sobre las Activities de la clase 3, adaptándolas al proyecto FlorApp Móvil. Se conversó sobre la instalación, clonación del repositorio y posibles problemas con las dependencias necesarias para trabajar en el proyecto.
 
-#**Tareas y responsables **
+# **Tareas y responsables **
 | Integrantes        | Tarea                                                                 |
 |--------------------|----------------------------------------------------------------------|
 | Kiara Fernandez     | Crear y subir las historias de usuario. |
@@ -27,7 +27,7 @@
  | Rubén Darío Bosque | Realizar el seguimiento general del avance y coordinar según disponibilidad. |
  |Equipo  |Continuar con las Activities, clonación del repositorio y coordinación de reuniones extraordinarias. |
 
-#**Acuerdos** 
+# **Acuerdos** 
 -Priorizar las historias de usuario, criterios de aceptación, documentación y elementos del Kanban.
 -Cada integrante realizará una parte del plan de pruebas o documentación.
 -La ejecución de los casos de prueba quedará planificada para el Sprint 2.
@@ -35,7 +35,7 @@
 -Mantener actualizada la Wiki y la documentación del proyecto.
 -Comunicar los avances en el grupo de WhatsApp.
 
-#**Problemas y riesgos **
+# **Problemas y riesgos **
 -Se identificaron dificultades de coordinación debido a la disponibilidad de los integrantes y a la falta de participación de algunos miembros.
 -También se identificaron dependencias entre tareas, principalmente entre historias de usuario, criterios de aceptación, pruebas y Activities.
 
