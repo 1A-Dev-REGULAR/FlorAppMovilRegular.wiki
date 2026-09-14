@@ -16,7 +16,7 @@
 
 -También se trabajó sobre las Activities de la clase 3, adaptándolas al proyecto FlorApp Móvil. Se conversó sobre la instalación, clonación del repositorio y posibles problemas con las dependencias necesarias para trabajar en el proyecto.
 
-# **Tareas y responsables **
+# **Tareas y Responsables**
 | Integrantes        | Tarea                                                                 |
 |--------------------|----------------------------------------------------------------------|
 | Kiara Fernandez     | Crear y subir las historias de usuario. |
@@ -35,11 +35,11 @@
 -Mantener actualizada la Wiki y la documentación del proyecto.
 -Comunicar los avances en el grupo de WhatsApp.
 
-# **Problemas y riesgos **
+# **Problemas y riesgos**
 -Se identificaron dificultades de coordinación debido a la disponibilidad de los integrantes y a la falta de participación de algunos miembros.
 -También se identificaron dependencias entre tareas, principalmente entre historias de usuario, criterios de aceptación, pruebas y Activities.
 
-# **Proximos pasos** 
+# **Próximos pasos**
 * Crear y subir las historias de usuario.
 * Completar los criterios de aceptación.
 * Continuar con el plan y los casos de prueba.
