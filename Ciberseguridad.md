@@ -7,5 +7,5 @@
 ### Capturas curso Cisco: Introducción a Ciberseguridad
 <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/f2880c3e-4ca2-41cd-9b37-e1c51178ef55" />
 
-<img width="70%" height="939" alt="image" src="https://github.com/user-attachments/assets/99effbfa-f546-4241-8503-b9b4b184497c" />
+<img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/99effbfa-f546-4241-8503-b9b4b184497c" />
 
