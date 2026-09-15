@@ -3,3 +3,6 @@
 | Documentos | Descripción |
 |------------|-------------------------------------------------------------|
 | [Plan de Seguridad](https://docs.google.com/document/d/1W1ZGw3j76NyPsJK3WN5YWbFbjKBaLSJh/edit?usp=sharing&ouid=100730742155712207585&rtpof=true&sd=true) | Documentación de plan de seguridad - Proyecto Integrador y Ciberseguridad. |
+
+### Capturas curso Cisco: Introducción a Ciberseguridad
+<img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/f2880c3e-4ca2-41cd-9b37-e1c51178ef55" />
