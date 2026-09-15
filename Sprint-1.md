@@ -23,9 +23,9 @@
 | Darío Bosque          | Completar los criterios de aceptación junto con el equipo. |
 | Ignacio Bentivoglio           | Apoyar en la trazabilidad, plan de pruebas y organización del Kanban.|
 | Carlos Balbastro         | Cargar requerimientos y tareas en el backlog y continuar con mejoras del sitio web. |
-| María Florencia Lorenzati           | Continuar con la documentación de la Wiki. | 
- | Rubén Darío Bosque | Realizar el seguimiento general del avance y coordinar según disponibilidad. |
- |Equipo  |Continuar con las Activities, clonación del repositorio y coordinación de reuniones extraordinarias. |
+| María Florencia Lorenzati | **- Proyecto Integrador:** Comienzo de documentación IEEE830. Definición de arquitectura, delimitación del alcance Web/Móvil, asignación de roles, matriz de usuarios y especificación de Requerimientos Funcionales y No Funcionales. Creación y adición de información en la Wiki (home, testing y aplicaciones móviles). Revisión y ajuste de documentaciones varias.<br>**- App móvil:** Diseño del flujo de navegación en Figma (adaptación de web a móvil). Desarrollo de la vista y lógica de `ContactoActivity` e `IngresoActivity`.<br>**- Testing:** Creación y estructuración de la planilla de Plan de pruebas, matriz de trazabilidad y creación de 5 casos de prueba para la pantalla de Contacto. Documentación del plan de pruebas de software (resumen ejecutivo, alcance de las pruebas, criterios de aceptación o rechazo).<br>**- Ciberseguridad:** Redacción de la descripción y objetivos, plan de seguridad y revisión del control de acceso por ID. |
+| Rubén Darío Bosque | Realizar el seguimiento general del avance y coordinar según disponibilidad. |
+|Equipo  |Continuar con las Activities, clonación del repositorio y coordinación de reuniones extraordinarias. |
 
 # **Acuerdos** 
 -Priorizar las historias de usuario, criterios de aceptación, documentación y elementos del Kanban.
