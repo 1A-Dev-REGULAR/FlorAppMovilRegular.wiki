@@ -59,7 +59,7 @@ Los elementos de la pantalla se buscan por su `android:id`, el mismo que figura 
 | Celular Android con **depuración USB** activada | Dispositivo donde se ejecuta la prueba |
 | App FlorApp instalada en el celular | Es la app que se prueba |
 | Backend Django funcionando (`runserver 0.0.0.0:8000`) | El login consulta al servidor |
-| Usuario de prueba registrado: `docente@florapp.com` / `UserPass123!` | Credenciales que usa la prueba |
+| Usuario de prueba registrado: `docente@florapp.com` / `UserPass123` | Credenciales que usa la prueba |
 
 ---
 
