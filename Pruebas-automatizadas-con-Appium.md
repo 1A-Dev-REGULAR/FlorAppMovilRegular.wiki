@@ -33,7 +33,7 @@ Las pruebas están en un **módulo aparte** del código de la app (`app`), para 
 
 | ID automatización | Caso de prueba | Método | Qué verifica |
 | :--- | :--- | :--- | :--- |
-| AUT-LOG-01 | TC-LOG-01 – Autenticación exitosa con credenciales válidas | `LoginTest.testLoginExitoso` | Login correcto → se abre la Galería con el botón "Perfil" (sesión activa) → LoginActivity queda cerrada |
+| AUT-LOG-01 | TC-LOG-01 – Autenticación exitosa con credenciales válidas | `LoginTest.testLoginExitoso` | Login correcto → se abre la Galería con el botón "Mi Perfil" en la barra de navegación (sesión activa) → LoginActivity queda cerrada |
 
 ### Relación entre los pasos del caso y el código (AUT-LOG-01)
 
@@ -42,7 +42,7 @@ Las pruebas están en un **módulo aparte** del código de la app (`app`), para 
 | 1-2. Abrir la app y presionar "Iniciar sesión" | Espera que termine la bienvenida y toca `btnLogin` en la pantalla de ingreso |
 | 3-4. Ingresar correo y contraseña | Escribe en `etUsuario` y `etPassword` |
 | 5. Presionar "Iniciar sesión" | Oculta el teclado y toca `btnLogin` |
-| 6-7. Verificar Galería y sesión activa | Espera `btnPerfil`, verifica que diga "Perfil" y que la pantalla actual sea `GaleriaActivity` |
+| 6-7. Verificar Galería y sesión activa | Espera `txtIngreso` (barra de navegación inferior), verifica que diga "Mi Perfil" y que la pantalla actual sea `GaleriaActivity` |
 | 8. Verificar que LoginActivity fue cerrada | Presiona "Atrás" y verifica que no se vuelva a `LoginActivity` |
 
 Los elementos de la pantalla se buscan por su `android:id`, el mismo que figura en los archivos XML de los layouts (por ejemplo `com.ispc.florappmovil:id/btnLogin`).
@@ -167,8 +167,8 @@ gradlew.bat :appium-tests:test
 | :--- | :--- |
 | `Connection refused` o `Could not start a new session` al empezar | El servidor Appium no está encendido. Ejecutar `appium` en una terminal. |
 | `adb ... install ... timed out after 20000ms` (primera ejecución) | El celular tarda en instalar las apps auxiliares de Appium o muestra un aviso de **Play Protect** esperando respuesta. La prueba ya amplía el tiempo a 120 s; mirar el celular y tocar **"Instalar de todos modos"** si aparece el aviso. |
-| `TimeoutException` esperando `btnPerfil` | El login no funcionó: revisar que el backend Django esté encendido, que la IP en `local.properties` sea correcta y que el usuario de prueba esté registrado. |
-| `TimeoutException` esperando `btnLogin` al inicio | El celular estaba bloqueado o con la pantalla apagada. Desbloquearlo y repetir. |
+| `TimeoutException` esperando `txtIngreso` | El login no funcionó: revisar que el backend Django esté encendido, que la IP en `local.properties` sea correcta y que el usuario de prueba esté registrado. |
+| `TimeoutException` esperando `txtIngreso` al inicio | El celular estaba bloqueado o con la pantalla apagada. Desbloquearlo y repetir. |
 | `adb devices` no muestra el celular | Revisar el cable USB y que la **depuración USB** esté activada. Aceptar el aviso de "¿Permitir depuración USB?" en el celular. |
 | `java -version` muestra 1.8 | No afecta: Appium usa el Java indicado en `JAVA_HOME`. Comprobar con `"%JAVA_HOME%\bin\java" -version`. |
 
