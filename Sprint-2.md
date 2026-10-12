@@ -15,7 +15,7 @@
 
 ##  Temas tratados
 - Se realizó una revisión general de los entregables y la planificación de las fases para evitar bloqueos entre el desarrollo del backend (Django REST Framework) y el frontend móvil (Android Studio).
-- Se estableció como metodología obligatoria el uso de **GitFlow con Git** y la protección de ramas (`main` y `develop`) en los repositorios de **GitHub**, exigiendo Pull Requests y aprobaciones previas para mantener la estabilidad del código.
+- Se estableció como metodología obligatoria el uso de ramas y la protección de `main` y `develop` en los repositorios de **GitHub**, exigiendo Pull Requests y aprobaciones previas para mantener la estabilidad del código.
 - Se distribuyeron las tareas de integración por componentes (Login, Perfil, Galería, Contacto y Registro) junto con la ejecución del testing cruzado de pantallas y pruebas de seguridad.
 - Se avanzó en la aplicación de las consignas de ciberseguridad sobre el backend (variables de entorno, restricciones de CORS, logs de seguridad y serializers protegidos).
 
