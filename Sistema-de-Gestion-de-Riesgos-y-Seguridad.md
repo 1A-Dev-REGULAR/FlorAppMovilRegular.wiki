@@ -68,7 +68,88 @@ Las medidas de seguridad implementadas protegen directamente los requerimientos 
 
 ---
 
+## 7. Interrelación ciberseguridad y testing (casos de prueba)
 
+Conforme a la matriz oficial de QA del proyecto (QA Test Cases), se planificaron, diseñaron y ejecutaron los siguientes casos de prueba en materia de ciberseguridad:
 
+- **TC-SEC-01 (Validación de bloqueo contra modificación IDOR - Método PUT / BUG-SEC-01) [Pull Request #94](https://github.com/1Adevelopers/moduloweb/pull/94):**
+  - *Política relacionada:* POL-SEC-04.
+  - *Descripción:* Comprueba que al intentar modificar registros o la propiedad de plantas de otros usuarios cambiando el ID en solicitudes PUT, el sistema bloquee la acción.
+  - *Diseñado por:* M. Florencia Lorenzati.
+  - *Ejecutado por:* Ignacio Bentivoglio y M. Florencia Lorenzati.
+  - *Resultado:* Bug inicial: permitía modificar fichas ajenas y reasignar propiedad cambiando el ID en la URL. Fix (PR #94): validación estricta en backend con `_obtener_especie_permitida` (retorna 403 Forbidden) y manejo de errores en frontend. Re-ejecutado con éxito.
+  - *Estado Final:* Pass.
 
+- **TC-SEC-02 (Validación de bloqueo contra lectura IDOR en URL - Método GET / BUG-SEC-02) [Pull Request #94](https://github.com/1Adevelopers/moduloweb/pull/94):**
+  - *Política relacionada:* POL-SEC-04.
+  - *Descripción:* Comprueba que al cambiar el parámetro numérico en la barra de direcciones para acceder a fichas privadas de otros usuarios, el sistema bloquee la visualización y retorne acceso denegado.
+  - *Diseñado por:* Ignacio Bentivoglio.
+  - *Ejecutado por:* M. Florencia Lorenzati.
+  - *Resultado:* Bug inicial: permitía visualizar datos confidenciales de fichas ajenas alterando el ID en la URL. Fix (PR #94): protección con `auth.guard.ts`, parámetro `es_edicion=true` en servicio y limpieza de interfaz con `this.form.reset()`. Re-ejecutado con éxito.
+  - *Estado Final:* Pass.
 
+- **TC-SEC-PUB-01 (Verificación de denegación de acceso anónimo en endpoints protegidos):**
+  - *Política relacionada:* POL-SEC-03.
+  - *Descripción:* Comprueba que el backend de Django rechaza de inmediato cualquier intento de modificación (POST, PUT, DELETE) o acceso a rutas privadas sin token JWT, respondiendo con un código de estado 401 Unauthorized.
+  - *Diseñado por:* M. Florencia Lorenzati.
+  - *Ejecutado por:* Ignacio Bentivoglio.
+  - *Resultado:* PASSED (El sistema reconoce que no hay Token de acceso, por lo que bloquea la petición y devuelve el código de estado 401 Unauthorized).
+
+- **TC-SEC-PUB-02 (Verificación de disponibilidad en endpoints públicos esenciales):**
+  - *Política relacionada:* POL-SEC-03.
+  - *Descripción:* Comprueba que los recursos indispensables (como la galería de flora, el inicio de sesión y el registro) permanezcan abiertos para usuarios anónimos o visitantes.
+  - *Diseñado por:* M. Florencia Lorenzati.
+  - *Ejecutado por:* Ignacio Bentivoglio.
+  - *Resultado:* PASSED (El sistema permite el acceso de manera fluida respondiendo con código HTTP 200 OK y mostrando la información correspondiente).
+
+- **TC-SEC-ROL-01 (Prevención de Escalada de Privilegios mediante PUT en Serializers de Usuarios):**
+  - *Política relacionada:* POL-SEC-03 / POL-SEC-04.
+  - *Descripción:* Verificar que un usuario con rol no administrador (Docente) no pueda elevar sus privilegios a Administrador alterando el JSON del campo rol en petición PUT hacia la API de usuarios.
+  - *Diseñado por:* Ignacio Bentivoglio.
+  - *Ejecutado por:* M. Florencia Lorenzati.
+  - *Resultado:* PASSED (El servidor procesa la solicitud manteniendo el rol asignado por defecto con éxito).
+
+- **TC-SEC-ROL-02 (Prevención de Escalada de Privilegios por Administrador):**
+  - *Política relacionada:* POL-SEC-03.
+  - *Descripción:* Verificar que un usuario con rol administrador, pueda elevar los privilegios de un usuario con rol Docente a rol Administrador alterando el JSON del campo rol en petición PUT hacia la API de usuarios.
+  - *Diseñado por:* Ignacio Bentivoglio.
+  - *Ejecutado por:* M. Florencia Lorenzati.
+  - *Resultado:* PASSED (El servidor procesa la solicitud asignando el rol dado por el admin).
+
+- **TC-SEC-04 (Validación de emisión de Token JWT y ciclo de vida de acceso):**
+  - *Política relacionada:* POL-SEC-02.
+  - *Descripción:* Comprueba que el backend de Django procese correctamente las credenciales y emita el par de tokens (access y refresh) con los tiempos de expiración configurados.
+  - *Diseñado por:* Carlos Balbastro.
+  - *Ejecutado por:* Kiara Fernandez.
+  - *Resultado:* PASSED (El servidor responde con código 200 OK y devuelve un JSON con los tokens access y refresh para su almacenamiento local).
+
+- **TC-SEC-05 (Validación de rechazo de acceso no autorizado en endpoints protegidos GET/PUT):**
+  - *Política relacionada:* POL-SEC-02.
+  - *Descripción:* Comprueba que el backend bloquee de forma estricta cualquier intento de lectura o modificación del perfil sin un token JWT válido o vigente.
+  - *Diseñado por:* Eric Heredia.
+  - *Ejecutado por:* Kiara Fernandez.
+  - *Resultado:* PASSED (El backend deniega el acceso al recurso protegido y devuelve el mensaje de error de credenciales no provistas).
+
+- **TC-SEC-06 (Integración del cliente Android en lectura y actualización de perfil con JWT):**
+  - *Política relacionada:* POL-SEC-02.
+  - *Descripción:* Comprueba que la interfaz Android inyecte de forma transparente el token en el encabezado HTTP y gestione correctamente la respuesta del servidor.
+  - *Diseñado por:* Darío Bosque.
+  - *Ejecutado por:* Kiara Fernandez.
+  - *Resultado:* PASSED (La solicitud viaja con el token Bearer, el servidor procesa los cambios, responde 200 OK y la interfaz refleja los datos actualizados).
+
+- **TC-SEC-07 (Validación de cierre de sesión seguro y purga de credenciales locales):**
+  - *Política relacionada:* POL-SEC-02.
+  - *Descripción:* Cierre de sesión local, redirección a IngresoActivity y bloqueo de navegación hacia atrás.
+  - *Diseñado por:* Kiara Fernandez.
+  - *Ejecutado por:* Kiara Fernandez.
+  - *Resultado:* PASSED (La app elimina la sesión almacenada, redirige exitosamente a la pantalla de IngresoActivity y restringe el botón de retroceso impidiendo reingresar a la sesión).
+
+---
+
+## 8. Trazabilidad de Pull Requests y Commits (Evidencias de Autoría)
+
+- **[Pull Request #90](https://github.com/1Adevelopers/moduloweb/pull/90/commits)** Implementación de autenticación JWT (aporte, parte de jwt ya estaba realizado por mis compañeros), serializador personalizado, permisos granulares y guards iniciales en Angular. *(María Florencia Lorenzati)*.
+
+- **[Pull Request #94](https://github.com/1Adevelopers/moduloweb/pull/94/commits)** Corrección y blindaje integral contra la vulnerabilidad IDOR (Backend + Frontend + Limpieza de interfaz). *(María Florencia Lorenzati)*.
+
+- **[Pull Request #88](https://github.com/1Adevelopers/moduloweb/pull/88)** Implementación de protección en serializadores y prevención de escalada de privilegios frente a modificación de roles por métodos PUT. (Ignacio Martín Bentivoglio).
