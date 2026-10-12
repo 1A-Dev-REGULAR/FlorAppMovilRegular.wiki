@@ -9,7 +9,7 @@
 ---
 
 ##  Objetivo
-- Organizar, estructurar y ejecutar las tareas correspondientes al Sprint 2 del proyecto FlorApp Móvil, priorizando la higiene de ramas en GitFlow, la implementación del backend con seguridad (JWT y permisos), la conexión de las pantallas nativas de la aplicación Android, el testing cruzado, la automatización de pruebas y la actualización del sistema de gestión de riesgos y documentación técnica.
+- Organizar, estructurar y ejecutar las tareas correspondientes al Sprint 2 del proyecto FlorApp Móvil, priorizando la higiene de ramas en Github, la implementación del backend con seguridad (JWT y permisos), la conexión de las pantallas nativas de la aplicación Android, el testing cruzado, la automatización de pruebas y la actualización del sistema de gestión de riesgos y documentación técnica.
 
 ---
 
