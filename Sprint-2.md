@@ -42,6 +42,7 @@
 
 ### Carlos Balbastro
 * **Backend & Ciberseguridad:** Instalación y configuración de `djangorestframework-simplejwt` en Django, actualizando `settings.py` e implementando los endpoints de generación de token (`feature/jwt-auth`). Definición de políticas de autorización según perfiles y permisos de usuarios. Redacción del *Sistema de Gestión de Riesgos de la Aplicación Móvil* en la Wiki y grabación del video explicativo sobre la fundamentación del JWT.
+*Video Demostración - Actividad 3 (Ciberseguridad y JWT)* [Video](https://drive.google.com/file/d/1eSkDZ3mS40UUDDwG89LE54OrMPDg7KMx/view?usp=sharing)
 * **Testing:** Ejecución de pruebas funcionales y de seguridad sobre la pantalla de Registro.
 
 ### María Florencia Lorenzati
