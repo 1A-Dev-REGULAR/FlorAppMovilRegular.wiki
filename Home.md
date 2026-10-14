@@ -14,7 +14,11 @@ FlorApp es una solución educativa e integral orientada a la concientización so
 * Gestión de usuarios docentes (ABM).
 * Formulario de Contacto: Formulario directo de consultas generales.
 * Perfil: Pantalla para editar los datos personales de la cuenta propia y cerrar sesión.
-* Exclusión explícita: La app móvil no incluye el ABM de fichas de especies (creación, edición o eliminación de plantas), el cual se realiza únicamente desde la plataforma web.
+* Actualmente la App cuenta con ABM para creación, modificación y eliminación de fichas.
+* Roles diferidos:
+  - Si se ingresa como invitado solo se pueden observar la galeria de fichas y enviar consultas desde formulario de contacto.
+  - Si se ingresa como docente, se puede ver la galeria de fichas, crear nuevas fichas y modificar unicamente las fichas propias
+  - Si se ingresa como administrador, se puede gestionar todas las fichas del sistema y todos los usuarios registrados.
 
 ---
 
