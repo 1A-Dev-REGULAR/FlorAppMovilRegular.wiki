@@ -10,6 +10,7 @@ Esta sección documenta la **prueba automatizada de interfaz del flujo crítico 
 | Clase de test | `app/src/androidTest/java/com/ispc/florappmovil/flujos/LoginFlujoCriticoTest.java` |
 | Dispositivo probado | Samsung Galaxy J7 Pro (SM-J730GM), Android 9, por USB |
 | Responsable | Eric Heredia |
+| Reporte | [LoginFlujoCriticoTest](https://drive.google.com/file/d/1fLTTT4pUiuPuzqyX129UmocRO8pWzuta/view?usp=sharing) |
 
 ---
 
