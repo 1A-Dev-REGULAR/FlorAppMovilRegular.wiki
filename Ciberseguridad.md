@@ -4,6 +4,7 @@
 |------------|-------------------------------------------------------------|
 | [Plan de Seguridad](https://docs.google.com/document/d/1W1ZGw3j76NyPsJK3WN5YWbFbjKBaLSJh/edit?usp=sharing&ouid=100730742155712207585&rtpof=true&sd=true) | Documentación de plan de seguridad - Proyecto Integrador y Ciberseguridad. |
 | [Sistema de gestión de riesgos y seguridad](https://github.com/1Adevelopers/FlorAppMovil/wiki/Sistema-de-Gestion-de-Riesgos-y-Seguridad) | Documento de ciberseguridad - monitoreo, auditoria y responsabilidades. |
+| [Demostratición: Arquitectura JWT](https://drive.google.com/file/d/1eSkDZ3mS40UUDDwG89LE54OrMPDg7KMx/view?usp=sharing) | Video explicativo sobre la implementación de JSON Web Tokens (JWT), expiración de sesiones y protección de endpoints en Django REST Framework.|
 
 ### Capturas curso Cisco: Introducción a Ciberseguridad
 <img width="70%" height="70%" alt="image" src="https://github.com/user-attachments/assets/f2880c3e-4ca2-41cd-9b37-e1c51178ef55" />
