@@ -9,7 +9,7 @@ Este módulo (`appium-tests`) contiene las **pruebas automatizadas de interfaz**
 | Cliente Appium | `io.appium:java-client:9.3.0` |
 | Dispositivo probado | Samsung Galaxy J7 Pro (SM-J730GM) por USB |
 | Responsables | Eric Heredia, Kiara Fernández |
-| Reporte | [Resultado del Test](https://drive.google.com/file/d/1FtkTZbjHKSw08aqF9ZfVUxMHPmfxcmWI/view?usp=sharing) |
+| Reporte | [LoginTest](https://drive.google.com/file/d/1H46NAOuahFRi6cMur97pavhkNyHLQx5W/view?usp=sharing) |
 
 ---
 
