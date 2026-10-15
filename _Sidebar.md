@@ -2,7 +2,7 @@
 
 ---
 
-* **Gestión y General**
+* **Planificación y Sprints**
   * [Bitácora](Bitacora)
   * [Sprint 1](Sprint-1)
   * [Sprint 2](Sprint-2)
