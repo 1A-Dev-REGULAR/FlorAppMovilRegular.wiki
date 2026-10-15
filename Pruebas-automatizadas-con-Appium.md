@@ -1,5 +1,3 @@
-# Pruebas automatizadas con Appium – FlorApp Móvil
-
 Este módulo (`appium-tests`) contiene las **pruebas automatizadas de interfaz** de la aplicación móvil FlorApp. Las pruebas usan **Appium + Java (JUnit)**: abren la app en un celular Android real y ejecutan los mismos pasos que haría un usuario, verificando automáticamente el resultado.
 
 | Dato | Valor |
