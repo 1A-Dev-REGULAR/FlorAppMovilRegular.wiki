@@ -1,5 +1,3 @@
-# Flujo crítico con Espresso y Screen Object – FlorApp Móvil
-
 Esta sección documenta la **prueba automatizada de interfaz del flujo crítico de login** realizada con **Espresso**, organizada con el patrón **Screen Object** e incluyendo **chequeos automáticos de accesibilidad**.
 
 | Dato | Valor |
