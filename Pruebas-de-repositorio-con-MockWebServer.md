@@ -1,5 +1,3 @@
-# Pruebas de repositorio con MockWebServer – FlorApp Móvil
-
 Esta sección documenta las **pruebas unitarias del repositorio de Contacto** (`ContactoRepository`). Verifican cómo reacciona la app ante distintas respuestas del servidor **sin usar el backend Django real**, gracias a **MockWebServer**.
 
 | Dato | Valor |
