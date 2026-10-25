@@ -7,9 +7,9 @@ Esta sección documenta las pruebas automatizadas End-to-End (E2E) y de interfaz
 | **Lenguaje / Framework** | Java + JUnit |
 | **Tipo de prueba** | Automatizada E2E, UI Testing, Caja Negra |
 | **Clases / Pantallas probadas** | `com.ispc.florappmovil.RegisterActivity`<br>`com.ispc.florappmovil.IngresoActivity` |
-| **Clases de test** | `RegistroE2ETest.java` |
-| **Responsables** | Darío Bosque / Kiara Fernández / Eric Heredia |
-| **Reportes / Evidencias** | `registro_qa_auto_1.mp4/png` / `registro_qa_auto_2.mp4/png` |
+| **Clases de test** | `RegistroTest.java` |
+| **Responsables** | Darío Bosque |
+| **Reportes / Evidencias** | `registro_qa_auto_1.png`,`registro_qa_auto_2.png` / `cancelar_registro_qa_auto_1.png`,`cancelar_registro_qa_auto_2.png`, `Automatización End-to-End (E2E) en formulario de Registro y conexión con backend.mp4`. |
 
 ---
 
@@ -37,7 +37,7 @@ En el módulo de Registro, las pruebas automatizadas cubren el flujo completo de
 
 ## 3. Pruebas implementadas
 
-### Suite 1: `RegistroE2ETest` - Flujo Exitoso (REG-AUTO-01)
+### Suite 1: `RegistroTest` - Flujo Exitoso (REG-AUTO-01)
 - **Requerimiento / US:** `#US03` (Registro de Docente)
 
 | ID Automatización | Método de Test | Caso / Acción simulada | Verificación y Criterio de Éxito |
@@ -46,7 +46,7 @@ En el módulo de Registro, las pruebas automatizadas cubren el flujo completo de
 
 ---
 
-### Suite 2: `RegistroE2ETest` - Cancelación (REG-AUTO-02)
+### Suite 2: `RegistroTest` - Cancelación (REG-AUTO-02)
 - **Requerimiento / US:** `#US03` (Botón de Arrepentimiento / Cancelación)
 
 | ID Automatización | Método de Test | Dato de entrada evaluado | Criterio de validación |
@@ -76,19 +76,19 @@ Para esta prueba es de carácter **obligatorio** tener el backend de Django en e
 1. Iniciar **Appium Server** en la consola o GUI (`appium -p 4723`).
 2. Abrir el proyecto de automatización en el IDE (IntelliJ / Android Studio / Eclipse).
 3. Asegurarse de que el emulador de Android esté encendido y con la APK de FlorApp instalada.
-4. Ejecutar la clase `RegistroE2ETest.java` como Test de JUnit.
+4. Ejecutar la clase `RegistroTest.java` como Test de JUnit.
 
 ## 6. Resultado de la ejecución
 
 | Fecha | Entorno de Ejecución | Tests Ejecutados | Resultado | Evidencias |
 | :---: | :--- | :---: | :---: | :--- |
-| **11/10/2026** | Windows 10 — Dispositivo Físico / Emulador | 2 de 2 pasaron | **100% successful** | `registro_qa_auto_1`, `registro_qa_auto_2` en Drive del equipo |
+| **11/10/2026** | Windows 10 — Dispositivo Físico / Emulador | 2 de 2 pasaron | **100% successful** | `registro_qa_auto_1`,`registro_qa_auto_2`, `cancelar_registro_qa_auto_1`, `cancelar_registro_qa_auto_2` en Drive del equipo |
 
 ```text
 ==============================================================================
 Test Results:
-[PASSED] RegistroE2ETest > registroDocente_flujoCompleto_redireccionaLogin
-[PASSED] RegistroE2ETest > registroCancelado_botonArrepentimiento_redireccionaInicio
+[PASSED] RegistroTest > registroDocente_flujoCompleto_redireccionaLogin
+[PASSED] RegistroTest > registroCancelado_botonArrepentimiento_redireccionaInicio
 
 2 tests completed, 0 failed, 0 skipped.
 ==============================================================================
