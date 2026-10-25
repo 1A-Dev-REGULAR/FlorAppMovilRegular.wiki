@@ -16,3 +16,4 @@
     * [Pruebas de repositorio con MockWebServer](Pruebas-de-repositorio-con-MockWebServer)
     * [Flujo crítico con Espresso y Screen Object](Flujo-critico-con-Espresso-y-Screen-Object)
     * [Pruebas automatizadas con Appium](Pruebas-automatizadas-con-Appium)
+    * [Pruebas automatizadas con Appium-Registro Docente](Pruebas-automatizadas-con-Appium)
