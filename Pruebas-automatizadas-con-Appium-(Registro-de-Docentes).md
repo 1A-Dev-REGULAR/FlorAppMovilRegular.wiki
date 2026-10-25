@@ -37,21 +37,21 @@ En el módulo de Registro, las pruebas automatizadas cubren el flujo completo de
 
 ## 3. Pruebas implementadas
 
-### Suite 1: `RegistroE2ETest` - Flujo Exitoso (TC-03-REG-AUTO-01)
+### Suite 1: `RegistroE2ETest` - Flujo Exitoso (REG-AUTO-01)
 - **Requerimiento / US:** `#US03` (Registro de Docente)
 
 | ID Automatización | Método de Test | Caso / Acción simulada | Verificación y Criterio de Éxito |
 | :--- | :--- | :--- | :--- |
-| **TC-03-REG-AUTO-01** | `registroDocente_flujoCompleto_redireccionaLogin` | Ingreso de datos válidos (nombre, email, pass > 8 caracteres), selección de Términos (RGPD) y clic en Registrar. | El backend responde 201 Created. La app muestra el Toast de éxito y el driver de Appium detecta la visibilidad del botón de Login en la nueva pantalla. |
+| **REG-AUTO-01** | `registroDocente_flujoCompleto_redireccionaLogin` | Ingreso de datos válidos (nombre, email, pass > 8 caracteres), selección de Términos (RGPD) y clic en Registrar. | El backend responde 201 Created. La app muestra el Toast de éxito y el driver de Appium detecta la visibilidad del botón de Login en la nueva pantalla. |
 
 ---
 
-### Suite 2: `RegistroE2ETest` - Cancelación (TC-03-REG-AUTO-02)
+### Suite 2: `RegistroE2ETest` - Cancelación (REG-AUTO-02)
 - **Requerimiento / US:** `#US03` (Botón de Arrepentimiento / Cancelación)
 
 | ID Automatización | Método de Test | Dato de entrada evaluado | Criterio de validación |
 | :--- | :--- | :--- | :--- |
-| **TC-03-REG-AUTO-02** | `registroCancelado_botonArrepentimiento_redireccionaInicio` | Ingreso de datos parciales (Nombre y Email) y pulsación del botón `tvVolverALogin`. | La app aborta el proceso inmediatamente, no envía la petición HTTP a Django, limpia los datos y redirige a la pantalla de Ingreso. |
+| **REG-AUTO-02** | `registroCancelado_botonArrepentimiento_redireccionaInicio` | Ingreso de datos parciales (Nombre y Email) y pulsación del botón `tvVolverALogin`. | La app aborta el proceso inmediatamente, no envía la petición HTTP a Django, limpia los datos y redirige a la pantalla de Ingreso. |
 
 ---
 
@@ -66,5 +66,39 @@ dependencies {
     testImplementation 'org.seleniumhq.selenium:selenium-java:4.8.3'
 }
 ```
-Nota: Se requiere tener el servidor de Appium (Appium Desktop o vía NPM) instalado y corriendo en el puerto 4723.
+*Nota: Se requiere tener el servidor de Appium (Appium Desktop o vía NPM) instalado y corriendo en el puerto 4723.*
+
+## 5. Ejecución de las pruebas
+
+Para esta prueba es de carácter **obligatorio** tener el backend de Django en ejecución (`python manage.py runserver 0.0.0.0:8000`) y el dispositivo/emulador conectado a la misma red.
+
+### Procedimiento:
+1. Iniciar **Appium Server** en la consola o GUI (`appium -p 4723`).
+2. Abrir el proyecto de automatización en el IDE (IntelliJ / Android Studio / Eclipse).
+3. Asegurarse de que el emulador de Android esté encendido y con la APK de FlorApp instalada.
+4. Ejecutar la clase `RegistroE2ETest.java` como Test de JUnit.
+
+## 6. Resultado de la ejecución
+
+| Fecha | Entorno de Ejecución | Tests Ejecutados | Resultado | Evidencias |
+| :---: | :--- | :---: | :---: | :--- |
+| **11/10/2026** | Windows 10 — Dispositivo Físico / Emulador | 2 de 2 pasaron | **100% successful** | `registro_qa_auto_1`, `registro_qa_auto_2` en Drive del equipo |
+
+```text
+==============================================================================
+Test Results:
+[PASSED] RegistroE2ETest > registroDocente_flujoCompleto_redireccionaLogin
+[PASSED] RegistroE2ETest > registroCancelado_botonArrepentimiento_redireccionaInicio
+
+2 tests completed, 0 failed, 0 skipped.
+==============================================================================
+```
+
+## 7. Problemas frecuentes y soluciones
+
+| Síntoma | Causa probable | Solución |
+| :--- | :--- | :--- |
+| `ConnectionRefusedError` en la consola | Appium Server no está corriendo. | Iniciar el servidor Appium en el puerto esperado (usualmente `4723`) antes de correr el test. |
+| `NoSuchElementException` al buscar botones | El ID del elemento en el XML cambió o la pantalla tardó en cargar. | Usar `WebDriverWait` (`wait.until(...)`) en lugar de `Thread.sleep()` para esperar que el elemento esté visible. |
+| El test de registro completo falla en el aserto final | La app intentó conectarse a `localhost` en lugar de la IP del backend. | Asegurarse de que `RetrofitClient` tenga la IP local de la PC configurada y el backend Django acepte conexiones externas. |
 
