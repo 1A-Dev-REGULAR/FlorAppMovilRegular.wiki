@@ -27,13 +27,15 @@ A continuación, puedes acceder de forma directa a las distintas secciones de la
 
 | Sección | Descripción |
 | :--- | :--- |
-| [**Aplicaciones Móviles**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Aplicaciones-M%C3%B3viles) | Documentación general de la app y especificaciones del producto. |
 | [**Documento IEEE 830**](https://docs.google.com/document/d/1L7RHo08NYPlwv7Eu4EYWFAa6pMuoNQeuAel_XPOghBY/edit?tab=t.0#heading=h.n2hfdzjfnnc5) | Especificación de requisitos de software actualizada al cierre de la Evidencia 5. |
+| [**Póster Digital del Proyecto**](https://drive.google.com/file/d/13CgHDf9LBzmzSaYCVDLxYvgOaVP5N2UD/view?usp=drive_link) | Presentación gráfica e infografía resumen de FlorApp Móvil. |
 | [**Bitácora**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Bitacora) | Documentación de trabajo, actas de reuniones y registros colaborativos. |
-| [**Ciberseguridad**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Ciberseguridad) | Buenas prácticas, manejo de tokens y seguridad implementada. |
 | [**Sprint 1**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Sprint-1) | Planificación, objetivos, tareas, acuerdos y seguimiento del sprint actual. |
+| [**Sprint 2**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Sprint-2) | Planificación, objetivos, entregables e incremento del producto final. |
+| [**Aplicaciones Móviles**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Aplicaciones-M%C3%B3viles) | Documentación general de la app y especificaciones del producto. |
+| [**Ciberseguridad**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Ciberseguridad) | Buenas prácticas, manejo de tokens y seguridad implementada. |
 | [**Testing**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Testing) | Casos de prueba, escenarios y validación de criterios de aceptación. |
-| [**Tablero Kanban**](https://github.com/orgs/1Adevelopers/projects/6) | Acceso directo al flujo de trabajo y seguimiento de issues en GitHub Projects. |
+| [**Tablero Kanban**](https://github.com/orgs/1Adevelopers/projects/6) | Acceso directo al flujo de trabajo y seguimiento de issues en GitHub Projects. 
 | [**Fichas de Flora Nativa de Córdoba**](https://docs.google.com/document/d/1L7RHo08NYPlwv7Eu4EYWFAa6pMuoNQeuAel_XPOghBY/edit?tab=t.9k9bncmu1pot) | Álbum y registro de especies nativas para facilitar la carga de información. |
 
 ---
