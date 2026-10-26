@@ -1,11 +1,11 @@
-# 🧪 Documentación de Pruebas Automatizadas Móviles (Appium)
+#  Documentación de Pruebas Automatizadas Móviles (Appium)
 
-## 📌 Resumen Ejecutivo
+##  Resumen Ejecutivo
 Se implementó una suite de pruebas automatizadas de interfaz de usuario (UI) utilizando **Appium**, **JUnit** y **Selenium WebDriver** para garantizar la correcta renderización e integridad de los componentes iniciales de **FlorApp** en dispositivos físicos.
 
 ---
 
-## 📋 Ficha Técnica del Caso de Prueba Automatizado (`TC-ING-AUT-01`)
+##  Ficha Técnica del Caso de Prueba Automatizado (`TC-ING-AUT-01`)
 
 | Campo | Detalle |
 | :--- | :--- |
@@ -23,7 +23,7 @@ Se implementó una suite de pruebas automatizadas de interfaz de usuario (UI) ut
 
 ---
 
-## 🎯 Criterio de Aceptación Técnico (`CA-ING-AUT-03`)
+##  Criterio de Aceptación Técnico (`CA-ING-AUT-03`)
 
 > **Dado que** la prueba automatizada inicia la aplicación desde `SplashActivity` sin token JWT activo,  
 > **Cuando** el script de Appium aguarde la transición a `IngresoActivity`,  
@@ -31,7 +31,7 @@ Se implementó una suite de pruebas automatizadas de interfaz de usuario (UI) ut
 
 ---
 
-## ⚙️ Precondiciones y Configuración Técnica
+##  Precondiciones y Configuración Técnica
 1. Servidor de **Appium Server GUI** activo y escuchando peticiones[cite: 2].
 2. Dispositivo móvil físico (Samsung) conectado vía depuración USB con la app instalada.
 3. Configuración de actividad inicial en `AndroidManifest.xml`:
@@ -40,7 +40,7 @@ Se implementó una suite de pruebas automatizadas de interfaz de usuario (UI) ut
 
 ---
 
-## 🔄 Pasos de Ejecución (Script Técnico)
+##  Pasos de Ejecución (Script Técnico)
 1. Inicializar el driver de Appium (`AndroidDriver`) en el dispositivo objetivo.
 2. Esperar de forma explícita la transición sincrónica desde `SplashActivity` hacia `IngresoActivity`.
 3. Validar mediante aserciones programáticas (`assertTrue`) la presencia y renderizado visual de los componentes:
