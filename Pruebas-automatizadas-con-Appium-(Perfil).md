@@ -19,5 +19,5 @@
 ## Estado y Observaciones de Entorno
 * **Script de Código:** Desarrollado e integrado formalmente en Java dentro de la suite de pruebas del proyecto[cite: 1, 2].
 * **Ejecución Local:** Verificado y validado satisfactoriamente el funcionamiento mediante flujo funcional manual en dispositivo físico Samsung Galaxy A14[cite: 1, 2].
-<img width="500" alt="perfil-test-01" src="https://github.com/user-attachments/assets/66ee93eb-3d83-4653-8a52-9c5161064a57" />
-<img width="500"  alt="perfil-test-02" src="https://github.com/user-attachments/assets/13bee436-e4f9-4a49-a776-53e653bda11a" />
+<img width="200" alt="perfil-test-01" src="https://github.com/user-attachments/assets/66ee93eb-3d83-4653-8a52-9c5161064a57" />
+<img width="800"  alt="perfil-test-02" src="https://github.com/user-attachments/assets/13bee436-e4f9-4a49-a776-53e653bda11a" />
