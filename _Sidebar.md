@@ -18,4 +18,6 @@
     * [Pruebas E2E de Login con Appium](Pruebas-automatizadas-con-Appium)
     * [Pruebas E2E de Registro con Appium](Pruebas-automatizadas-con-Appium-(Registro-de-Docentes))
     * [Pruebas E2E de Ingreso con Appium](Pruebas-automatizadas-con-Appium-(Ingreso))
+    * [Pruebas E2E de Vista de Perfil](Pruebas-automatizadas-con-Appium-(Perfil))
+
 
