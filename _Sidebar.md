@@ -6,6 +6,7 @@
   * [Bitácora](Bitacora)
   * [Sprint 1](Sprint-1)
   * [Sprint 2](Sprint-2)
+  *[Sprint 3 Final-Regular] (Sprint-3)
 
 * **Módulo App**
   * [Aplicaciones Móviles](https://github.com/1Adevelopers/FlorAppMovil/wiki/Aplicaciones-M%C3%B3viles)
