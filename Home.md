@@ -15,6 +15,7 @@ A continuación, puedes acceder de forma directa a las distintas secciones de la
 | [**Bitácora**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Bitacora) | Documentación de trabajo, actas de reuniones y registros colaborativos. |
 | [**Sprint 1**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Sprint-1) | Planificación, objetivos, tareas, acuerdos y seguimiento del sprint 1. |
 | [**Sprint 2**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Sprint-2) | Planificación, objetivos, entregables e incremento del producto final. |
+| [**Sprint 3**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Sprint-3) | Planificación, objetivos, entregables e incremento del producto final. |
 | [**Aplicaciones Móviles**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Aplicaciones-M%C3%B3viles) | Documentación general de la app y especificaciones del producto. |
 | [**Ciberseguridad**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Ciberseguridad) | Buenas prácticas, manejo de tokens y seguridad implementada. |
 | [**Testing**](https://github.com/1Adevelopers/FlorAppMovil/wiki/Testing) | Casos de prueba, escenarios y validación de criterios de aceptación. |
