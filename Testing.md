@@ -5,12 +5,12 @@
 | [Plan de Pruebas](https://docs.google.com/document/d/1dIExWh_I8524SlqVYxXxLcCzYf_Z3jH6GlzanWpuLw0/edit?usp=sharing) | Documento marco que define la estrategia de QA, alcance, criterios de aceptación, herramientas y entornos de prueba. |
 | [Planilla de Test Cases](https://docs.google.com/spreadsheets/d/149s7t0FSNicdBmSMZw66QXke1f7svicE/edit?usp=sharing&ouid=102995282210908779473&rtpof=true&sd=true) | Matriz detallada de casos de prueba con pasos de ejecución, datos de entrada, resultados esperados y estados. |
 | [Reporte de Bugs](https://github.com/1Adevelopers/FlorAppMovil/milestone/4) | Registro y seguimiento de incidencias, errores visuales y fallos detectados, gestionados en el tablero Kanban. |
-| [Accesibilidad](https://github.com/1Adevelopers/FlorAppMovil/wiki/Accesibilidad) | Auditoría de usabilidad y estándares WCAG 2.2 AA (contraste, TalkBack, ScrollView y touch targets de 48dp). |
+| [Accesibilidad](https://github.com/1A-Dev-REGULAR/FlorAppMovilRegular/wiki/Accesibilidad) | Auditoría de usabilidad y estándares WCAG 2.2 AA (contraste, TalkBack, ScrollView y touch targets de 48dp). |
 | [Pruebas Unitarias de ViewModel y Validador](https://drive.google.com/drive/folders/1Vm_M_vNkEumfKqujJDLM1DuDjRJcf2we) | Evidencias y reporte HTML ejecutable (ZIP) de los tests locales sobre `ContactoViewModel` y `ContactoValidador`. |
-| [Pruebas de repositorio con MockWebServer](https://github.com/1Adevelopers/FlorAppMovil/wiki/Pruebas-de-repositorio-con-MockWebServer) | Pruebas unitarias sobre `ContactoRepository` simulando respuestas HTTP (200 OK / 500 Error) en la PC sin backend real. |
-| [Flujo crítico con Espresso y Screen Object](https://github.com/1Adevelopers/FlorAppMovil/wiki/Flujo-cr%C3%ADtico-con-Espresso-y-Screen-Object) | Pruebas de UI instrumentadas en emulador/dispositivo para validar navegación y formularios de forma automatizada. |
-| [Pruebas Automatizadas E2E de Login con Appium](https://github.com/1Adevelopers/FlorAppMovil/wiki/Pruebas-automatizadas-con-Appium) | Suite de pruebas End-to-End (E2E) ejecutadas sobre la APK compilada para validar flujos de usuario completos. |
-| [Pruebas automatizadas E2E de Registro con Appium](https://github.com/1Adevelopers/FlorAppMovil/wiki/Pruebas-automatizadas-con-Appium-(Registro-de-Docentes)) | Pruebas de interfaz End-to-End en celular real con Appium para validar el alta de nuevos usuarios y las validaciones de registro. |
+| [Pruebas de repositorio con MockWebServer](https://github.com/1A-Dev-REGULAR/FlorAppMovilRegular/wiki/Pruebas-de-repositorio-con-MockWebServer) | Pruebas unitarias sobre `ContactoRepository` simulando respuestas HTTP (200 OK / 500 Error) en la PC sin backend real. |
+| [Flujo crítico con Espresso y Screen Object](https://github.com/1A-Dev-REGULAR/FlorAppMovilRegular/wiki/Flujo-cr%C3%ADtico-con-Espresso-y-Screen-Object) | Pruebas de UI instrumentadas en emulador/dispositivo para validar navegación y formularios de forma automatizada. |
+| [Pruebas Automatizadas E2E de Login con Appium](https://github.com/1A-Dev-REGULAR/FlorAppMovilRegular/wiki/Pruebas-automatizadas-con-Appium) | Suite de pruebas End-to-End (E2E) ejecutadas sobre la APK compilada para validar flujos de usuario completos. |
+| [Pruebas automatizadas E2E de Registro con Appium](https://github.com/1A-Dev-REGULAR/FlorAppMovilRegular/wiki/Pruebas-automatizadas-con-Appium-(Registro-de-Docentes)) | Pruebas de interfaz End-to-End en celular real con Appium para validar el alta de nuevos usuarios y las validaciones de registro. |
 
 # Guía de Ejecución de Pruebas - FlorApp Móvil
 

@@ -9,7 +9,7 @@
   * [Sprint 3](Sprint-3)
 
 * **Módulo App**
-  * [Aplicaciones Móviles](https://github.com/1Adevelopers/FlorAppMovil/wiki/Aplicaciones-M%C3%B3viles)
+  * [Aplicaciones Móviles](https://github.com/1A-Dev-REGULAR/FlorAppMovilRegular/wiki/Aplicaciones-M%C3%B3viles)
   * [Ciberseguridad](Ciberseguridad)
     * [Sistema de Gestión de Riesgos y Seguridad](Sistema-de-Gestion-de-Riesgos-y-Seguridad)
     * [Pruebas de API Autenticación](Pruebas-De-Api-Autenticacion)
