@@ -2,7 +2,7 @@
 
 | Documentos | Descripción |
 |------------|-------------------------------------------------------------|
-| [Plan de Pruebas](https://docs.google.com/document/d/1dIExWh_I8524SlqVYxXxLcCzYf_Z3jH6GlzanWpuLw0/edit?usp=sharing) | Documento marco que define la estrategia de QA, alcance, criterios de aceptación, herramientas y entornos de prueba. |
+| [Plan de Pruebas](https://docs.google.com/document/d/1TVm9OZ-gGNNvJBh98cgFAeFf7bHSA_CgEtDGITFfYCg/edit?usp=sharing) | Documento marco que define la estrategia de QA, alcance, criterios de aceptación, herramientas y entornos de prueba. |
 | [Planilla de Test Cases](https://docs.google.com/spreadsheets/d/149s7t0FSNicdBmSMZw66QXke1f7svicE/edit?usp=sharing&ouid=102995282210908779473&rtpof=true&sd=true) | Matriz detallada de casos de prueba con pasos de ejecución, datos de entrada, resultados esperados y estados. |
 | [Reporte de Bugs](https://github.com/1Adevelopers/FlorAppMovil/milestone/4) | Registro y seguimiento de incidencias, errores visuales y fallos detectados, gestionados en el tablero Kanban. |
 | [Accesibilidad](https://github.com/1A-Dev-REGULAR/FlorAppMovilRegular/wiki/Accesibilidad) | Auditoría de usabilidad y estándares WCAG 2.2 AA (contraste, TalkBack, ScrollView y touch targets de 48dp). |
