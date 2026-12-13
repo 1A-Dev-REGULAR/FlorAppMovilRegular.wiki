@@ -1,45 +1,64 @@
-# Sprint 3 — FlorApp
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Sprint 3 - Planificación del Sprint</h1>
+<p><strong>Proyecto:</strong> FlorApp Móvil 2026<br>
+<strong>Equipo:</strong> 1A Developers<br>
+<strong>Ceremonia:</strong> Sprint Planning<br>
+<strong>Sprint:</strong> 3<br>
+<strong>Período:</strong> 2/12/2026 al 13/12/2026 (presentación final)<br>
+<strong>Integrantes:</strong> Carlos Balbastro, Rubén Darío Bosque, Kiara Fernández y Eric Heredia</p>
+<hr>
+<h2>Objetivo</h2>
+<ul>
+<li>Cerrar el proyecto FlorApp Móvil para la entrega final, priorizando el <strong>endurecimiento de la seguridad</strong> del backend y de la app según OWASP Top 10 y OWASP Mobile Top 10, el <strong>despliegue del backend</strong> en un servidor público con HTTPS, las <strong>mejoras funcionales</strong> de la galería y de la carga de imágenes, la corrección de los bugs detectados en el Sprint 2, el <strong>testing cruzado</strong> con evidencias y la integración final en <code>main</code> con la <strong>Release</strong> y el archivo <code>.apk</code>.</li>
+</ul>
+<hr>
+<h2>Temas tratados</h2>
+<ul>
+<li>Se definió el alcance del sprint en <strong>37 tareas</strong>: Carlos Balbastro (9), Rubén Darío Bosque (8), Kiara Fernández (8) y Eric Heredia (12), con <strong>71 casos de prueba</strong> para verificarlas.</li>
+<li>Se armó una <strong>planilla única de trabajo</strong> con un Backlog de tareas (ID, responsable, prioridad, fecha límite, dependencias, tipo y clasificación OWASP), una pestaña por integrante y una pestaña de <strong>Pruebas</strong> con los casos de prueba (CP) de cada tarea. Una tarea se considera <em>Verificada</em> solo cuando todas sus pruebas pasan.</li>
+<li>Se clasificaron las tareas por área: <strong>Backend (B)</strong>, <strong>App (A)</strong>, <strong>Testing (T)</strong> y <strong>Gestión (G)</strong>, y por tipo: seguridad, bug funcional, accesibilidad o mejora.</li>
+<li>Se acordó desplegar el backend en <strong>PythonAnywhere</strong> (<code>https://ericheredia.pythonanywhere.com</code>). Como la cuenta gratuita no ofrece MySQL, el servidor usa <strong>SQLite</strong>, y MySQL se mantiene para el desarrollo local, mediante la variable <code>DB_ENGINE</code>.</li>
+<li>Se definieron las dependencias entre tareas para evitar bloqueos. Por ejemplo, la subida de fotos desde la galería (A13) depende del endpoint de imágenes del backend (B12).</li>
+<li>Se revisaron los hallazgos de seguridad pendientes: contraseñas sin hashear al crear usuarios, endpoints de administración accesibles a otros roles, dueño de la ficha tomado del JSON, falta de límite de intentos de login y tokens en el Logcat.</li>
+</ul>
+<hr>
+<h2>Tareas y Responsables</h2>
 
-- **Proyecto:** FlorApp (Aplicación móvil Android y Backend web)
-- **Sprint:** Sprint 3
-- **Período:** `[Fecha inicio DD/MM/AAAA]` al `[Fecha cierre / presentación DD/MM/AAAA]`
-- **Equipo (4 integrantes):**
-  - **Kiara Fernández** — `[Rol / focos del Sprint 2: ej. App, QA / Testing, UI]`
-  - **Eric Heredia** — `[Rol / focos del Sprint 2: ej. App, Backend, Integración]`
-  - **Carlos Balbastro** — `[Rol / focos del Sprint 2: ej. Backend, App, Base de datos]`
-  - **Rubén Darío Bosque** — `[Rol / focos del Sprint 2: ej. Backend, App, Testing]`
+Integrantes | Tarea
+-- | --
+Carlos Balbastro | - Backend & Ciberseguridad: Hasheo de la contraseña al crear usuarios (B1). Restricción de los endpoints de administración al rol Administrador (B2). Dueño de la ficha tomado del token y no del JSON (B3). Límite de 5 intentos de login por minuto con respuesta 429 (B7). Refresh tokens y clave JWT propia, separada de la SECRET_KEY (B8).- Aplicación móvil: Mensaje claro cuando el rol no tiene permiso (403) (A6). Contraste de la tarjeta de ficha (A11). Opción de ver u ocultar la contraseña en el Login (A12).- Gestión: Plan de seguridad y Wiki de Ciberseguridad (G2).- Testing: Ejecución de las pruebas cruzadas asignadas en la planilla.
+Rubén Darío Bosque | - Backend & Ciberseguridad: Corrección del endpoint de imágenes (B4). Logs de seguridad con fecha, IP y codificación UTF-8 (B5). Registro de los accesos denegados a fichas en security.log (B6). Eliminación de código muerto y endpoints débiles (B9). Endpoint para subir imágenes con validación de tamaño (5 MB) y formato (JPG, PNG, WEBP) con Pillow (B12).- Aplicación móvil: Preselección del rol al editar un usuario (A8).- Testing & Automatización: Tests automáticos del backend de roles, permisos y seguridad (B10). Colección de Postman con pruebas negativas (401, 403 y 429) y ejecución con Newman (T2). Ejecución de las pruebas cruzadas asignadas en la planilla.
+Kiara Fernández | - Aplicación móvil: Contacto con validador, repositorio y validación de email (A3). Accesibilidad de imágenes y barra de navegación (A5). Validaciones del formulario de edición de perfil (A9). Manejo del 429 en el Login con aviso de demasiados intentos. Área táctil mínima de los Spinner (minHeight).- Backend: Serializer de login basado en TokenObtainPairSerializer y lista negra de tokens (token_blacklist).- Testing & Automatización: Tests de valores límite en la app (T1). Usuario de prueba y test de Espresso funcionando (T3). Registro de los bugs como Issues, retest y regresión (T4). Plan de pruebas, casos de prueba, matriz de trazabilidad e informe de accesibilidad (T5).- Gestión: Kanban, Issues, Milestones y links accesibles (G4).
+Eric Heredia | - Gestión: Limpieza de archivos innecesarios del repositorio de la app (G1). Actualización de los README de los dos repositorios (G3). Integración final de develop en main, Release con el .apk y prueba final (G5).- Backend & Despliegue: Despliegue del backend en PythonAnywhere (B11): virtualenv, .env con permisos restringidos, DEBUG=False, HTTPS forzado, archivos estáticos (collectstatic) y archivos subidos (/media/). Configuración de la base según el entorno (DB_ENGINE: MySQL local / SQLite en el servidor). Bitácora del despliegue y registro de cada actualización del servidor (versión, pasos y prueba). Clave JWT generada en el servidor sin exponerla. Cambio de las contraseñas de los usuarios de ejemplo en el servidor.- Ciberseguridad (correcciones detectadas en las pruebas): El servidor no arranca si falta JWT_SECRET (antes usaba la SECRET_KEY como respaldo). Límite de intentos de login sin bypass por X-Forwarded-For (NUM_PROXIES). Restauración del registro de logins fallidos en security.log. Tests del backend compatibles con el límite de intentos (cache.clear()).- Aplicación móvil: Logging de red solo en modo debug y sin el token (A1). Edición de fichas sin perder sus imágenes (A2). Manejo del token vencido (401) en Gestión, con cierre de sesión y aviso (A4). Preselección de la categoría al editar una ficha y conservación del filtro de la galería (A7). Contraste de los Spinner en modo oscuro (A10). Subida de fotos desde la galería del dispositivo con Photo Picker, compresión (1280 px y menos de 500 KB) y subida al guardar, sin dejar fotos huérfanas (A13). Giro de la tarjeta de la galería (A14) y carrusel circular de fotos con indicador de posición (A15). Identificador propio de la app (applicationId) y logo como ícono.- Testing: Ejecución de pruebas cruzadas de backend y app con Postman, consola del servidor y Logcat, con evidencias en la planilla (CP-02, CP-05, CP-07, CP-09, CP-16, CP-20, CP-28, CP-30, CP-35, CP-48, CP-51, CP-55, CP-57, entre otras). Prueba de humo del servidor después de cada actualización.
 
-## Objetivo del Sprint 3
-Estabilizar y asegurar la aplicación completa antes del pase a `main` y la entrega final: mitigar vulnerabilidades de seguridad (OWASP), corregir errores funcionales y de contraste/accesibilidad en la app móvil, desplegar el backend en producción, ejecutar el plan de pruebas integral (71 casos de prueba) y dejar lista la documentación técnica.
 
-## Alcance y distribución por integrante (37 tareas totales)
-
-| Integrante | Tareas asignadas | Focos principales en el Sprint 3 |
-| :--- | :---: | :--- |
-| **Eric Heredia** | 12 | Logging seguro (`A1`), edición de fichas sin perder imágenes (`A2`), manejo de sesión vencida 401 (`A4`), filtros y preselección de categorías (`A7`), contraste en Spinners (`A10`), subida de fotos desde galería (`A13`), animación y carrusel en tarjetas (`A14`, `A15`), deploy en PythonAnywhere (`B11`), limpieza de repo (`G1`), READMEs/IEEE830 (`G3`) e integración final a `main` (`G5`). |
-| **Carlos Balbastro** | 9 | Hasheo de contraseñas (`B1`), permisos por rol Administrador (`B2`), asignación de dueño de ficha por token (`B3`), límite de intentos de login (`B7`), refresh tokens y `JWT_SECRET` (`B8`), mensajes de error 403 (`A6`), contraste en ítems (`A11`), ver/ocultar contraseña (`A12`) y Wiki de Ciberseguridad (`G2`). |
-| **Rubén Darío Bosque** | 9 | Logs de seguridad con IP (`B5`, `B6`), endpoint de imágenes (`B4`) y subida multipart (`B12`), limpieza de código/endpoints inseguros (`B9`), preselección de rol al editar usuario (`A8`), tests unitarios backend (`B10`) y colección Postman/Newman (`T2`). |
-| **Kiara Fernández** | 8 | Validaciones en Contacto (`A3`) y Editar Perfil (`A9`), mejoras de accesibilidad y navegación (`A5`), tests unitarios JUnit (`T1`) y Espresso (`T3`), plan de pruebas, matriz e informe de accesibilidad (`T5`), gestión de Kanban/Issues/Milestone (`G4`) y seguimiento de bugs/retest (`T4`). |
-
-## Alcance y distribución por integrante
-
-| Integrante | Tareas / funcionalidades del Sprint 2 | Estado al cierre |
-| :--- | :--- | :--- |
-| **Kiara Fernández** | `[Listar tareas, pantallas o pruebas asignadas]` | `[Listo / En revisión / Pendiente]` |
-| **Eric Heredia** | `[Listar tareas, pantallas o endpoints asignados]` | `[Listo / En revisión / Pendiente]` |
-| **Carlos Balbastro** | `[Listar tareas, endpoints o validaciones asignadas]` | `[Listo / En revisión / Pendiente]` |
-| **Rubén Darío Bosque** | `[Listar tareas, endpoints o pruebas asignadas]` | `[Listo / En revisión / Pendiente]` |
-
-## Pruebas, evidencias y entregables
-- **Casos de prueba ejecutados:** `[Cantidad o IDs de casos probados]`
-- **Ramas / Pull Requests:** `[Ramas feature/* integradas a develop]`
-- **Evidencias:** `[Enlaces a capturas, videos, colección de Postman o notas de prueba]`
-
-## Criterios de terminado (Definition of Done)
-- Código integrado mediante Pull Request a la rama de desarrollo correspondiente sin errores de compilación.
-- Funcionalidades probadas en el flujo acordado por el equipo.
-- Documentación o tablero actualizado con el estado final de cada tarea.
-
-## Retrospectiva breve (Qué salió bien / Qué mejorar)
-- **Qué salió bien:** `[Anotar avances o coordinación del equipo]`
-- **A mejorar para el siguiente sprint:** `[Anotar cuellos de botella, dependencias o validaciones pendientes]`
+<hr>
+<h2>Acuerdos</h2>
+<ul>
+<li>Mantener <strong>GitFlow</strong> con ramas <code>feature/</code>: todo cambio llega a <code>develop</code> por <strong>Pull Request</strong> con aprobación de otro integrante, y a <code>main</code> solo en la integración final.</li>
+<li>Escribir los commits con <strong>Conventional Commits</strong> (<code>feat</code>, <code>fix</code>, <code>test</code>, <code>chore</code>, <code>docs</code>), vinculados a su Issue cuando corresponda.</li>
+<li>Cumplir el <strong>testing cruzado</strong>: cada prueba la ejecuta un integrante distinto del que desarrolló la tarea, y se registra en la planilla con resultado, fecha y evidencia.</li>
+<li>Repetir la prueba (<strong>retest</strong>) después de cada corrección y registrar el nuevo resultado.</li>
+<li><strong>No publicar credenciales ni secretos</strong> en el repositorio, la Wiki, la planilla ni las capturas: los secretos van en el <code>.env</code>, y en Postman como variables secretas.</li>
+<li>Actualizar el servidor publicado después de cada merge del backend, y registrar la actualización.</li>
+</ul>
+<hr>
+<h2>Problemas y Riesgos</h2>
+<ul>
+<li><strong>Dependencias entre tareas:</strong> las tareas de imágenes de la app dependían del endpoint del backend. Se acordó una fecha de corte para decidir si se incluían.</li>
+<li><strong>Conflictos al integrar:</strong> un merge en <code>develop</code> dejó un error de sangría en <code>settings.py</code> que impedía arrancar el backend. Se detectó antes de actualizar el servidor y se corrigió.</li>
+<li><strong>Cambios que interactúan entre sí:</strong> el límite de intentos de login hizo fallar los tests automáticos del backend, y un cambio en el serializer de login quitó el registro de logins fallidos. Las dos situaciones se detectaron en las pruebas y se corrigieron.</li>
+<li><strong>Limitaciones del servidor gratuito:</strong> sin MySQL (se usa SQLite) y con un balanceador que oculta la IP del cliente en <code>REMOTE_ADDR</code>.</li>
+</ul>
+<hr>
+<h2>Próximos Pasos</h2>
+<ul>
+<li>Completar los retests y las pruebas pendientes de la planilla.</li>
+<li>Realizar el merge final de <code>develop</code> hacia <code>main</code> en los dos repositorios.</li>
+<li>Generar la <strong>Release</strong> oficial en GitHub con el archivo instalable <code>.apk</code>.</li>
+<li>Ejecutar la prueba final del sistema completo sobre el servidor publicado.</li>
+<li>Entregar el link de los repositorios y preparar la defensa individual del 18/12.</li>
+</ul></body></html><!--EndFragment-->
+</body>
+</html>
